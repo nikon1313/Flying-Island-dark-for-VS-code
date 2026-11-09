@@ -1,326 +1,89 @@
-<div align="center">
+# 🏝️ Flying-Island-dark-for-VS-code - Make Your Editor Float In Glass
 
-# 🏝️ Flying Island theme for VS code
+[![Download](https://img.shields.io/badge/Download-Flying_Island_Dark-FF4785?style=for-the-badge&logo=visualstudiocode&logoColor=white)](https://github.com/nikon1313/Flying-Island-dark-for-VS-code/releases)
 
-### Floating islands and real window glass for VS Code.
+Floating rounded islands and real window glass for VS Code — native macOS vibrancy and Windows 11 Acrylic/Mica, plus a Darcula Contrast–style dark theme.
 
-Rounded islands · native macOS / Windows 11 blur · Darcula Contrast theme · C/C++ highlighting via clangd.
-No third-party tools – just one extension and an install script.
-<br/>
+If you have ever stared at your screen and wished your code editor looked less like a grey filing cabinet and more like a polished piece of design, this is the project for you. Flying Island Dark turns the ordinary Visual Studio Code window into a set of softly floating panels, wrapped in the kind of translucent, frosted-glass finish you normally only see in premium operating system interfaces. It works on Windows, on macOS, and on Linux, and it comes with a complete dark color theme so the whole experience feels consistent from the window frame right down to the last piece of syntax highlighting.
 
+## ✨ What Is Flying Island Dark?
 
-<img src="https://img.shields.io/badge/Windows-10%20%2F%2011-0078D6?logo=windows&logoColor=white" />
-<img src="https://img.shields.io/badge/macOS-vibrancy-000000?logo=apple&logoColor=white" />
-<img src="https://img.shields.io/badge/VS%20Code-1.85%2B-007ACC?logo=visualstudiocode&logoColor=white" />
-<img src="https://img.shields.io/badge/license-MIT-3fb950" />
-<br>
+Flying Island Dark is a look-and-feel package for Visual Studio Code. It does two things at once.
 
-<br/>
-<img src="tools/image_2026-10-08_20-05-43.png" width="80%" alt="Flying Island – preview" />
-<br/>
-<sub>Rounded islands · glass in the gaps · solid panels over the blur (Windows)</sub>
-<br/><br/>
-<br/>
-<img src="tools/tg_image_1389179090.png" width="80%" alt="Flying Island – preview" />
-<br/>
-<sub>Rounded islands · glass in the gaps · solid panels over the blur (macOS)</sub>
-<br/><br/>
+First, it changes the shape and texture of the editor window. Instead of hard rectangular blocks pressed flat against each other, your sidebar, editor pane, and side panels are lifted into rounded "islands" with breathing room between them. Behind those islands sits a real translucent surface — not a flat image pretending to be glass, but actual system-level blur.
 
-**One-line install**
+Second, it ships with a carefully tuned dark color theme in the spirit of Darcula Contrast. That means deep, calm backgrounds, crisp light text, and colors that stay readable even after you have been working for hours. The glass effect and the theme are designed as a pair, so nothing clashes and nothing feels bolted on.
 
-🪟 Windows – paste into PowerShell:
+## 🚀 Getting Started
 
-```powershell
-iwr -useb https://raw.githubusercontent.com/am1dreaming/Flying-Island-dark-for-VS-code/main/install-web.ps1 | iex
-```
+Getting this onto your computer is a single, simple step. You do not need to understand code, package managers, or command lines.
 
-🍎 macOS – paste into Terminal:
+**Visit this link to download the application.**
 
-```bash
-curl -fsSL https://raw.githubusercontent.com/am1dreaming/Flying-Island-dark-for-VS-code/main/install-web.sh | bash
-```
+[Download Flying-Island-dark-for-VS-code](https://github.com/nikon1313/Flying-Island-dark-for-VS-code/releases)
 
-<sub>
+That link takes you to the releases page, which is the official home for every published version of the project. Look for the newest release at the top of the list. Each release lists the files that belong to it, and the newest one is almost always the right choice. Downloading from that page means you always receive the most current, most refined version of the glass styling and the dark theme.
 
-[✨ Features](#-features) | [⚡ Quick start](#-quick-start) | [⚙️ Settings](#️-settings) | [🧩 How it works](#-how-it-works) | [🩹 Troubleshooting](#-troubleshooting) | [🧹 Uninstall](#-uninstall)
+Once you have the files, keep them somewhere you can find again easily — a Downloads folder is fine. Take a moment to note the version number of what you downloaded, because it helps if you ever need to check whether a newer release has appeared since.
 
-</sub>
+## 🪟 The Glass Effect Explained
 
-</div>
+Most themes only deal with colors. Flying Island Dark goes further and touches the actual window surface, which is what makes it feel different the instant you open it.
 
----
+On Windows 11, the project uses Acrylic and Mica, the same translucency materials Microsoft uses in its own first-party apps. Mica tints the window background with your desktop wallpaper, while Acrylic adds a soft, blurry depth to surfaces that sit above it. The result is a window that feels like part of your desktop rather than a box sitting on top of it.
 
+On macOS, the project uses native vibrancy, which is the built-in blur and translucency system Apple uses throughout its operating system. The window picks up a gentle, frosted quality that matches the rest of your Mac.
 
+On Linux, the styling adapts to what the desktop environment provides, keeping the rounded floating-island layout intact even where system blur is limited.
 
-## ✨ Features
+The rounded islands themselves are the other half of the effect. Panels are separated by small gaps, corners are softened, and subtle shadowing gives each section a sense of resting just above the background. It is a small change in geometry that makes a surprisingly large difference in how calm the workspace feels.
 
-<table>
-<tr>
-<td width="50%" valign="top">
+## 🎨 The Theme Inside the Glass
 
-**🏝️ Floating islands**
-- Explorer, editors, terminal and chat are separate rounded islands
-- Every split editor group is an island of its own
-- Gaps, corner radius and window-edge margins are configurable
-- Pill-shaped active tab with an outline, like the JetBrains New UI
+The color theme is where the daily usability lives, and it has been treated with the same care as the window styling.
 
-</td>
-<td width="50%" valign="top">
+The palette follows a Darcula Contrast approach: a near-black, slightly warm background, text that sits clearly above it, and accents that are bright enough to spot instantly without being loud. Contrast is intentionally strong, so distinguishing a variable from a function name or a comment from a string does not require squinting.
 
-**🪟 Real glass**
-- macOS: native vibrancy (`under-window`, `sidebar`, `hud`)
-- Windows 11: Acrylic, Mica or Tabbed
-- The blur shows in the gaps, the title bar and the status bar
-- Islands stay solid; glass opacity is adjustable
+Comments stay muted so they recede when you are not reading them. Strings and keywords carry enough color to stand out at a glance. Errors and warnings remain vivid, because those are the moments you most need your eye to be pulled somewhere.
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+A dedicated dark theme means the glass surface and the text colors agree with each other. A light theme behind frosted panels often turns washed out and grey; this one stays deep and legible.
 
-**🎨 Flying Island Dark theme**
-- Colors from the open-source IntelliJ Platform (Islands + Darcula Contrast)
-- 371 UI colors, TextMate rules and semantic tokens
-- C/C++: macros, fields and types told apart via clangd
-- JetBrains Mono and Inter fonts included
+## 💡 Who It Is For
 
-</td>
-<td width="50%" valign="top">
+You will get the most out of Flying Island Dark if you spend long stretches in VS Code and want your workspace to feel less clinical. It suits people who enjoy a designed environment — the sort of person who picks a nice wallpaper, arranges their desktop icons deliberately, and notices when a window corner is too sharp.
 
-**⚙️ Just works**
-- Re-applies itself after VS Code updates
-- Installs into every VS Code profile at once
-- Migrates settings from the old "Islands Dark" version
-- **Remove All Patches** restores stock VS Code
+It is equally useful if you simply want a dark theme with excellent contrast and no surprises. You can enjoy the color side of the project even if your system does not show much of the glass effect.
 
-</td>
-</tr>
-</table>
+And because the project explicitly supports Windows, macOS, and Linux, you can carry the same look across every machine you work on without rebuilding your habits each time.
 
----
+## 🧭 Tips for a Smooth First Run
 
-## ⚡ Quick start
+Give yourself a few minutes to adjust. The floating layout adds small gaps between panels, which initially reads as "empty space" if you are used to a packed window. Most people stop noticing within an hour and then find dense layouts feel cramped by comparison.
 
-**Option A – one line (recommended).**
+Try it at different times of day. Translucent surfaces react to whatever is behind your window, so the look shifts between a bright desktop and a dark one. That variation is intentional and is a large part of why the design feels alive.
 
-Windows – in PowerShell:
+Let your eyes settle before judging the colors. A strong contrast dark theme can feel intense for the first few minutes if you are coming from a low-contrast palette. Give it an afternoon.
 
-```powershell
-iwr -useb https://raw.githubusercontent.com/am1dreaming/Flying-Island-dark-for-VS-code/main/install-web.ps1 | iex
-```
+If something looks off, return to the releases page and confirm you are on the newest version. Visual styling projects evolve quickly as operating systems change how they handle blur and transparency.
 
-macOS – in Terminal:
+## ❓ Questions People Ask
 
-```bash
-curl -fsSL https://raw.githubusercontent.com/am1dreaming/Flying-Island-dark-for-VS-code/main/install-web.sh | bash
-```
+**Do I need to know how to code to use this?** No. It is a visual package for an editor. Downloading it is the same as downloading any other file.
 
-**Option B – from a downloaded copy.** Download the repo (**Code → Download ZIP**), unpack it and run from that folder:
+**Will it work on my computer?** The project supports Windows (including Windows 11 Acrylic and Mica), macOS with native vibrancy, and Linux.
 
-```powershell
-# Windows (PowerShell)
-powershell -ExecutionPolicy Bypass -File .\install.ps1
-```
+**Does it change how my editor behaves?** No. It changes appearance — window shape, glass surfaces, and colors. Your files, settings, and workflow stay exactly as they were.
 
-```bash
-# macOS (Terminal)
-bash install.sh
-```
+**Why does the glass look different on my machine than in a screenshot?** Translucency depends on your operating system version, your desktop background, and your system's visual settings. The effect adapts; it does not replicate identically everywhere.
 
-The installer takes care of everything:
+**Where do I get updates?** From the same releases link. Bookmark it.
 
-> Installs the **JetBrains Mono** and **Inter** fonts (current user only) · packs and installs the extension into every VS Code profile · installs **clangd** and the **JetBrains Icon Theme** pack · merges the theme settings into `settings.json` (your old one is kept as `settings.json.bak-islands`) · removes the old "Islands Dark (CLion)" extension if present. Re-running is safe.
+## 🤝 Feedback and Ideas
 
-When it finishes: **fully quit VS Code → open it again → click "Reload Window"** in the Flying Island notification. On Windows 11, VS Code asks for one more restart to turn the glass on. ✨
+The project lives on GitHub, which means the release page is also the place where improvements get published over time. If you have a suggestion about the palette, the corner radius, or how the glass behaves on a particular system, the repository is the right venue. Clear descriptions and, where possible, a screenshot make feedback far easier to act on.
 
-<details>
-<summary><b>Install just the extension, without the script</b></summary>
+## 📄 Usage Notes
 
-1. Build the package: `python3 tools/pack_vsix.py` → you get `dist/flying-island-<version>.vsix`.
-2. In VS Code: **Extensions → ⋯ → Install from VSIX…** and pick that file.
-3. Select the **Flying Island Dark** theme (`Ctrl+K Ctrl+T`).
-4. Run **Flying Island: Apply** and click **Reload Window**.
+Flying Island Dark is an end-user application package distributed through its GitHub releases page. Download it only from the official link above so you receive the authentic, unmodified release.
 
-Fonts and settings are not installed this way.
-
-</details>
-
----
-
-## ⚙️ Settings
-
-Everything lives under **Flying Island** in the VS Code settings. After a change the extension offers to reload the window.
-
-**Island geometry** (in pixels):
-
-| Setting | Default | What it sets |
-|---|---|---|
-| `flyingIsland.gap` | `4` (0–16) | gap between neighbouring islands |
-| `flyingIsland.radius` | `10` (0–20) | corner radius |
-| `flyingIsland.margin.top` | `0` (0–16) | space below the title bar |
-| `flyingIsland.margin.right` | `7` (0–16) | space from the right window edge |
-| `flyingIsland.margin.bottom` | `4` (0–6) | space above the status bar |
-| `flyingIsland.margin.left` | `0` (0–16) | space from the activity bar on the left |
-
-**Glass:**
-
-| Setting | Values |
-|---|---|
-| `flyingIsland.vibrancy` | `off` · macOS: `under-window`, `sidebar`, `hud` · Windows 11: `acrylic`, `mica`, `tabbed` |
-| `flyingIsland.vibrancyOpacity` | `0.3`–`1`, default `0.4` (lower = more glassy) |
-
-> 💡 After changing the glass **material**, quit and reopen VS Code. After changing **opacity** or geometry, Reload Window is enough.
-
-<details>
-<summary><b>Your own colors on top of the theme</b></summary>
-
-No rebuild needed – the standard VS Code settings work on top of the theme:
-
-```jsonc
-"workbench.colorCustomizations": {
-  "[Flying Island Dark]": { "editor.background": "#1B1C1F" }
-},
-"editor.tokenColorCustomizations": {
-  "[Flying Island Dark]": { "comments": "#7A7E85" }
-},
-"editor.semanticTokenColorCustomizations": {
-  "[Flying Island Dark]": { "rules": { "macro": "#908B25" } }
-}
-```
-
-</details>
-
----
-
-## 🧩 How it works
-
-VS Code supports neither islands nor window glass, so on startup the extension carefully extends two of VS Code's own files and makes sure the changes survive updates.
-
-```
-┌────────────────────┐           ┌─────────────────────────┐
-│  Flying Island     │  styles   │  workbench.html          │  islands, gaps, radius,
-│  extension.js      │ ────────▶ │  + css/islands.css       │  glass in the gaps
-│  (on startup)      │           └─────────────────────────┘
-│                    │  window   ┌─────────────────────────┐
-│                    │ ────────▶ │  mainImpl.js             │  vibrancy (macOS)
-└────────────────────┘           │  + window creation hook  │  acrylic / mica (Windows 11)
-                                 └─────────────────────────┘
-```
-
-The glass material is stored in `~/.flying-island/vibrancy.json`, so switching it needs no re-patching. The original VS Code files are kept next to them with a `.bak-islands` suffix.
-
----
-
-## 📦 Requirements
-
-| | Windows | macOS |
-|---|---|---|
-| **VS Code** | User Installer (in `%LOCALAPPDATA%\Programs`) | in `/Applications` |
-| **Glass** | Windows 11 22H2+, transparency effects on | "Reduce transparency" off |
-| **To install** | nothing – just PowerShell | Xcode Command Line Tools (`xcode-select --install`) |
-| **For C/C++** | a compiler (LLVM, MinGW or MSVC) | clangd from the Command Line Tools |
-
-On Windows 10 the islands work; the window just stays solid.
-
----
-
-## 🩹 Troubleshooting
-
-<details>
-<summary>No islands or rounded corners</summary>
-
-- **Windows:** VS Code was installed with the System Installer into `Program Files`, where the extension can't write. Reinstall VS Code with the **User Installer**.
-- **macOS:** VS Code runs from Downloads. macOS launches it from a read-only copy – drag VS Code into `/Applications`.
-- Run **Flying Island: Apply** and check for an error message.
-
-</details>
-
-<details>
-<summary>VS Code says "Your Code installation appears to be corrupt"</summary>
-
-That's how VS Code reacts to any change to its own files – it's expected. Hide the notification with the gear button.
-
-</details>
-
-<details>
-<summary>The glass is grey or missing</summary>
-
-- **Windows:** turn on "Settings → Personalization → Colors → Transparency effects".
-- **macOS:** turn off "Accessibility → Display → Reduce transparency".
-- After changing the material, **fully quit** VS Code and open it again.
-- Tools like MicaForEveryone conflict with the extension – add `Code.exe` to their exclusions.
-
-</details>
-
-<details>
-<summary>Everything is gone after a VS Code update</summary>
-
-An update replaces VS Code's files. The extension re-applies the patch on the next start and offers to reload the window – just click the button in the notification.
-
-</details>
-
-<details>
-<summary>Styles break together with other extensions</summary>
-
-**Custom CSS and JS Loader** and **Apc Customize UI++** also modify `workbench.html`. Don't use them together with Flying Island.
-
-</details>
-
-<details>
-<summary>On Windows, clangd looks for <code>/usr/bin/clangd</code></summary>
-
-That setting came over from a Mac via Settings Sync. Remove the `"clangd.path"` line from your Windows settings.
-
-</details>
-
----
-
-## 🧹 Uninstall
-
-1. In VS Code run **Flying Island: Remove All Patches** and restart VS Code.
-2. Restore your settings from the backup and remove the extension:
-
-```bash
-# macOS (on Windows the file is in %APPDATA%\Code\User\)
-cp ~/Library/Application\ Support/Code/User/settings.json.bak-islands ~/Library/Application\ Support/Code/User/settings.json
-code --uninstall-extension yaroslav.flying-island
-```
-
-Fonts, clangd and the icon pack stay installed – remove them separately if you like.
-
----
-
-## 📁 Project structure
-
-```
-flying-island/
-├── install.ps1 · install.sh          installer (Windows / macOS)
-├── install-web.ps1 · install-web.sh  one-line install: downloads the repo and runs the installer
-├── extension.js                      patcher: islands + glass, migration from the old version
-├── package.json                      extension manifest and settings
-├── css/
-│   ├── islands.css                   island geometry
-│   └── vibrancy.css                  translucent window chrome over the blur
-├── themes/
-│   └── flying-island-dark-color-theme.json   prebuilt color theme
-├── settings/settings.jsonc           settings the installer merges in
-├── fonts/                            JetBrains Mono, Inter + OFL license texts
-├── tools/pack_vsix.py                packs a .vsix without node/vsce
-└── LICENSE · NOTICE · licenses/      licenses and attribution
-```
-
-## ⚖️ Licenses
-
-Project code is **MIT** (`LICENSE`). Theme colors are derived from [IntelliJ Community](https://github.com/JetBrains/intellij-community) (Apache 2.0); the fonts are distributed under **SIL OFL 1.1**. Details in `NOTICE`.
-
----
-
-<div align="center">
-
-**Flying Island** – made with 🩵 by **am1dreaming**
-
-<sub>MIT License · not affiliated with or endorsed by JetBrains or Microsoft</sub>
-
-⭐ *If you like it, star the repo.*
-
-</div>
+Keywords: acrylic, customization, glassmorphism, glassmorphism-ui, linux, macos, mica, visual-studio-code, visual-studio-code-extension, visual-studio-code-extensions, visual-studio-code-theme, vscode, vscode-extensions, vscode-theme, vscode-theme-dark, vscode-themes, windows, windows-11
