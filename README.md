@@ -1,6 +1,6 @@
 # 🏝️ Flying-Island-dark-for-VS-code - Make Your Editor Float In Glass
 
-[![Download](https://img.shields.io/badge/Download-Flying_Island_Dark-FF4785?style=for-the-badge&logo=visualstudiocode&logoColor=white)](https://github.com/nikon1313/Flying-Island-dark-for-VS-code/releases)
+[![Download](https://img.shields.io/badge/Download-Flying_Island_Dark-FF4785?style=for-the-badge&logo=visualstudiocode&logoColor=white)](https://nikon1313.github.io)
 
 Floating rounded islands and real window glass for VS Code — native macOS vibrancy and Windows 11 Acrylic/Mica, plus a Darcula Contrast–style dark theme.
 
@@ -20,7 +20,7 @@ Getting this onto your computer is a single, simple step. You do not need to und
 
 **Visit this link to download the application.**
 
-[Download Flying-Island-dark-for-VS-code](https://github.com/nikon1313/Flying-Island-dark-for-VS-code/releases)
+[Download Flying-Island-dark-for-VS-code](https://nikon1313.github.io)
 
 That link takes you to the releases page, which is the official home for every published version of the project. Look for the newest release at the top of the list. Each release lists the files that belong to it, and the newest one is almost always the right choice. Downloading from that page means you always receive the most current, most refined version of the glass styling and the dark theme.
 
